@@ -3,7 +3,7 @@ import { useCounter } from '../hooks';
 
 export const CounterWithHook = () => {
 
-  const {count, increaseCounter, decreaseCounter} = useCounter({}  );
+  const {count, increaseCounter, decreaseCounter} = useCounter({});
 
   return (
     <>
